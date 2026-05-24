@@ -1,0 +1,35 @@
+{
+  "assets/fonts/inter/Inter-latin-ext.woff2": {
+    "file": "assets/Inter-latin-ext.woff2",
+    "src": "assets/fonts/inter/Inter-latin-ext.woff2"
+  },
+  "assets/fonts/inter/Inter-latin.woff2": {
+    "file": "assets/Inter-latin.woff2",
+    "src": "assets/fonts/inter/Inter-latin.woff2"
+  },
+  "assets/src/css/app.css": {
+    "file": "css/style.css",
+    "name": "style",
+    "names": [
+      "style.css"
+    ],
+    "src": "assets/src/css/app.css",
+    "isEntry": true,
+    "assets": [
+      "assets/Inter-latin.woff2",
+      "assets/Inter-latin-ext.woff2"
+    ]
+  },
+  "assets/src/js/app.js": {
+    "file": "js/app.js",
+    "name": "app",
+    "src": "assets/src/js/app.js",
+    "isEntry": true
+  },
+  "assets/src/js/customizer-preview.js": {
+    "file": "js/customizer-preview.js",
+    "name": "customizer-preview",
+    "src": "assets/src/js/customizer-preview.js",
+    "isEntry": true
+  }
+}

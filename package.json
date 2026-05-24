@@ -1,0 +1,17 @@
+{
+  "name": "newsmu-v2-theme",
+  "version": "2.0.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "NewsMu V2 WordPress theme frontend build.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "tailwindcss": "^4.0.0",
+    "vite": "^8.0.13"
+  }
+}

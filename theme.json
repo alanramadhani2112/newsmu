@@ -1,0 +1,57 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1180px"
+    },
+    "color": {
+      "custom": true,
+      "palette": [
+        { "slug": "newsmu-primary", "name": "NewsMu Primary", "color": "#008a3d" },
+        { "slug": "newsmu-secondary", "name": "NewsMu Secondary", "color": "#2c3688" },
+        { "slug": "newsmu-accent", "name": "NewsMu Accent", "color": "#faed21" },
+        { "slug": "newsmu-ink", "name": "NewsMu Ink", "color": "#151a1f" },
+        { "slug": "newsmu-muted", "name": "NewsMu Muted", "color": "#667085" },
+        { "slug": "newsmu-surface", "name": "NewsMu Surface", "color": "#ffffff" },
+        { "slug": "newsmu-background", "name": "NewsMu Background", "color": "#f7f8fa" }
+      ]
+    },
+    "spacing": {
+      "spacingScale": {
+        "operator": "*",
+        "increment": 1.5,
+        "steps": 7,
+        "mediumStep": 1.5,
+        "unit": "rem"
+      }
+    },
+    "typography": {
+      "fluid": false,
+      "fontFamilies": [
+        {
+          "fontFamily": "\"Inter\", -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif",
+          "name": "Inter / System Sans",
+          "slug": "system-sans"
+        },
+        {
+          "fontFamily": "Georgia, \"Times New Roman\", serif",
+          "name": "Editorial Serif",
+          "slug": "editorial-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--newsmu-background)",
+      "text": "var(--wp--preset--color--newsmu-ink)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--system-sans)",
+      "lineHeight": "1.7"
+    }
+  }
+}
